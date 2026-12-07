@@ -105,7 +105,7 @@ video:
   enable: true
   showTitle: true
   title: 精彩视频
-  url: https://blog.wmuhua.com/video/blog1.mp4 # 必填
+  url: https://blog.wmuhua.com/video/blog2.mp4 # 必填
   pic:
   thumbnails:
   height: # 如：400
@@ -217,7 +217,7 @@ clicklove:
 profile:
   avatar: /medias/avatar.jpg
   career: 一个技术宅
-  introduction: 对我来说，把一个复杂问题一点点拆开、搞明白，再让它正常运行，比什么都更踏实。很享受那种“东西坏了→拆开→研究→修好”的过程，从小到大家里很多东西都是自己修：家具、门窗锁、家电、水路、电路之类的，折腾越多越觉得有意思，后来还学过车床，钳工，电焊也能焊一点。一次意外，进入计算机领域，从事软件开发多年后，越发觉得，比起坐在电脑前做纯视图层，控制层反而更加有趣。
+  introduction: 对我来说，把一个复杂问题一点点拆开、搞明白，再让它正常运行，比什么都更踏实。很享受那种“东西坏了→拆开→研究→修好”的过程，从小学开始家里很什么东西坏了都是自己先拆了看能不能捣腾好：自行车、玩具、桌椅板凳门窗锁、空调洗衣机卫星锅、水路、电路之类的，折腾越多越觉得有意思，后来还学过车床，钳工，电焊。一次意外，进入计算机领域，从事软件开发多年后，越发觉得，比起坐在电脑前做纯软件，控制层反而更加有趣。
 
 
 # config my projects informations in about page.
@@ -572,7 +572,7 @@ subtitle:
   typeSpeed: 100 # 打字速度
   backSpeed: 50 # 删除速度
   sub:
-    - 视图层已成过往，控制层是现在进行时，在有限的时间里多做点有意义的事
+    - PLC、上位机、各类软件定制开发
     # - Never really desperate, only the lost of the soul
 
 # 手机二级菜单.
